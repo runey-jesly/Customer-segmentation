@@ -78,23 +78,23 @@ Different clustering algorithms were compared to understand customer behavior mo
 
 ### Dataset Preview
 
-(Add Dataset Preview.png)
+Dataset Preview.png
 
 ### Exploratory Data Analysis
 
-(Add Cluster Visualization1.png)
+Cluster Visualization1.png
 
-(Add Cluster Visualization2.png)
+Cluster Visualization2.png
 
-(Add Cluster Visualization3.png)
+Cluster Visualization3.png
 
 ### Elbow Method
 
-(Add Elbow Method Graph.png)
+Elbow Method Graph.png
 
 ### Cluster Matrix
 
-(Add Cluster Matrix.png)
+Cluster Matrix.png
 
 ---
 
